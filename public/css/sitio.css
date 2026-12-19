@@ -1,0 +1,170 @@
+:root {
+  --night: #1b1f3b;
+  --caramel: #945525;
+  --cream: #fffaf2;
+  --sand: #f7efe3;
+  --line: #dfd6c8;
+  --muted: #605951;
+  --display: "DM Serif Display", Georgia, serif;
+}
+* {box-sizing: border-box}
+[hidden] {display: none !important}
+html {scroll-padding-top: 92px; scroll-behavior: smooth}
+body {margin: 0; background: var(--cream); color: var(--night); font: 16px/1.55 "DM Sans",sans-serif}
+a {color: inherit; text-decoration: none}
+button, input, select {font: inherit; color: inherit}
+button, summary, select {cursor: pointer}
+button {border: 0; background: none}
+img {display: block; width: 100%; height: auto}
+h1, h2, h3, p, ul {margin: 0}
+ul {list-style: none; padding: 0}
+h1,h2,h3 {font: 400 1em/1.08 var(--display); letter-spacing: -.035em; text-wrap: balance}
+h2 {font-size: clamp(2rem,4vw,3.4rem)}
+h3 {font-size: clamp(1.55rem,2.4vw,2rem)}
+:focus-visible {outline: 3px solid #b36a26; outline-offset: 4px}
+.wrap {width: min(88%,1140px); margin-inline: auto}
+#brand-symbols {position: absolute}
+.skip-menu {position: fixed; z-index: 20; top: 0; left: 10px; padding: 12px; background: white; transform: translateY(-120%)}
+.skip-menu:focus {transform: none}
+
+/* Encabezado y portada */
+.nav {position: sticky; top: 0; z-index: 10; background: var(--cream); border-bottom: 1px solid var(--line)}
+.nav .wrap, .nav ul, .home, .btns, .ig-profile, .status, .hero-quicklinks {
+  display: flex;
+  align-items: center;
+}
+.nav .wrap {min-height: 78px; justify-content: space-between}
+.home {font: 600 1.65rem "Fredoka",sans-serif; letter-spacing: -.035em; gap: .55rem}
+.home svg {width: 44px; height: 44px; background: var(--night); border-radius: 50%; padding: 6px}
+.nav ul {gap: clamp(18px,3vw,44px); font-size: .92rem; font-weight: 600}
+.nav li a:not(.cta), .hero-quicklinks a {display: inline-block; padding-block: 10px}
+.nav li a:not(.cta):hover, .ig-profile:hover, .hero-quicklinks a:hover, .quick-categories a:hover {color: var(--caramel)}
+.btn, .cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  background: var(--night);
+  color: white;
+  border-radius: 40px;
+  font-weight: 600;
+  padding: 13px 26px;
+  transition: background .2s;
+}
+.btn:hover,.cta:hover {background: #373d60}
+.cta {padding: 10px 22px}
+.btn span,.cta span {font-size: 1.2em; line-height: 1}
+.hero .wrap {display: grid; grid-template-columns: 1.15fr 1fr; gap: 4%; align-items: center; padding-block: clamp(42px,5vw,74px)}
+.hero h1 {font-size: clamp(2.6rem,5.55vw,5.1rem); line-height: 1.02; margin: 24px 0; letter-spacing: -.045em}
+.hero em {color: var(--caramel); white-space: nowrap}
+.lead {max-width: 425px; font-size: clamp(1rem,1.35vw,1.14rem); color: var(--muted); line-height: 1.65}
+.status {gap: 10px; font-size: .88rem; font-weight: 600}
+.status i {width: 8px; height: 8px; border-radius: 50%; background: #ae7541}
+.open i {background: #357251}
+.btns {flex-wrap: wrap; gap: 14px 26px; margin: 30px 0 17px}
+.ig-profile {gap: 7px; width: fit-content; font-size: .92rem; font-weight: 600}
+.hero-quicklinks {gap: 22px; color: var(--muted); font-size: .86rem; font-weight: 500}
+.art img {aspect-ratio: 1; object-fit: cover; border-radius: 50% 50% 20px 20px}
+.quick-categories {display: grid; grid-template-columns: repeat(4,1fr); border-block: 1px solid var(--line)}
+.quick-categories a {font: 400 clamp(1.2rem,2vw,1.65rem) var(--display); text-align: center; margin-block: 22px; padding: 5px 0}
+.quick-categories a + a {border-left: 1px solid var(--line)}
+
+/* Secciones y favoritos */
+.sec {padding-block: clamp(50px,7vw,94px)}
+.sec-h, .fav-foot, .app, footer .wrap {display: flex; justify-content: space-between; align-items: center; gap: 16px}
+.sec-h {margin-bottom: clamp(22px,3vw,38px)}
+.eyebrow, .fav-label, .sz {display: block; color: var(--caramel); font-weight: 700; font-size: .75rem; letter-spacing: .09em; text-transform: uppercase}
+.eyebrow, .fav-label {margin-bottom: 10px}
+.featured-pair,.where,.remaining-favorites,.order .wrap {display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px,6vw,84px)}
+.featured-pair {grid-template-columns: 1.28fr 1fr; align-items: center}
+.pair-photo,.df-photo img,.map {border-radius: 18px}
+.fav-card {display: block; min-width: 0}
+.fav-card:hover h3,.fav-card:hover .fav-foot span {color: var(--caramel)}
+.pair-products .fav-card {padding-block: 24px}
+.pair-products .fav-card + .fav-card {border-top: 1px solid var(--line)}
+.fav-desc, .muted, #order-help, #menu .sec-h p {font-size: .95rem; color: var(--muted); margin-top: 10px}
+.fav-foot {margin-top: 16px; font-size: .9rem; font-weight: 600}
+.fav-foot strong {font-size: 1.11rem; color: var(--caramel)}
+.remaining-favorites {margin-top: 38px}
+.remaining-favorites a {display: grid; grid-template-columns: 39% 1fr; gap: 22px; align-items: center}
+.remaining-favorites h3 {font-size: 1.65rem}
+.fav-all {display: flex; width: fit-content; margin: 44px auto 0; background: transparent; color: var(--night); border: 1px solid var(--night)}
+.fav-all:hover {color: white}
+
+/* Entrega, horarios y contacto */
+.order {background: var(--night); color: var(--cream)}
+.order .wrap {align-items: center}
+.order .sec-h {display: block; margin: 0}
+.order .eyebrow,.about .eyebrow {color: #f2b966}
+#order-help {display: block; color: #e1dfdb; max-width: 370px}
+.app {border-bottom: 1px solid #ffffff40; padding: 17px 0; font-size: 1.2rem}
+.app:hover, footer a:hover {color: #f2b966}
+.app strong {font-weight: 500}
+.hours {width: 100%; border-collapse: collapse}
+.hours th,.hours td {border-bottom: 1px solid var(--line); padding: 9px 0; font-weight: 400; text-align: left}
+.hours td {text-align: right; font-variant-numeric: tabular-nums}
+.today :is(th,td) {color: var(--caramel); font-weight: 700}
+.card h3 {margin-bottom: 20px}
+.wa-help,#late-service {display: inline-block; margin: 16px 0; font-weight: 600; text-decoration: underline; text-underline-offset: 4px}
+.map {overflow: hidden}
+.map iframe {display: block; width: 100%; height: 220px; border: 0}
+.about, footer {background: var(--night); color: var(--cream)}
+.about .wrap {display: flex; gap: 7%; align-items: center; max-width: 920px}
+.about svg {width: 17%; flex-shrink: 0}
+.about p {margin-top: 20px; line-height: 1.8}
+footer {font-size: .86rem; color: #e8e3dc; padding-bottom: 26px}
+footer .wrap {flex-wrap: wrap; padding-top: 15px}
+footer .wrap:first-child {border-top: 1px solid #ffffff38}
+
+@media (max-width: 940px) {
+  .wrap {width: 91%}
+  .remaining-favorites a {display: block}
+  .fav-body {padding-top: 14px}
+  .featured-pair {grid-template-columns: 1fr 1fr; gap: 25px}
+  .pair-photo {aspect-ratio: 1; object-fit: cover}
+  .btns {gap: 16px}
+  .hero .btn {padding-inline: 18px}
+  .nav ul {gap: 16px}
+}
+@media (max-width: 760px) {
+  html {scroll-padding-top: 74px}
+  .nav .wrap {min-height: 62px}
+  .home {font-size: 1.3rem; gap: 6px}
+  .home svg {width: 35px; height: 35px; padding: 5px}
+  .nav li:not(:nth-child(2),:last-child) {display: none}
+  .cta {padding: 9px 16px; gap: 7px}
+  .hero .wrap {display: flex; flex-direction: column; padding: 36px 0 26px; gap: 20px}
+  .intro {text-align: center}
+  .hero h1 {font-size: clamp(2.2rem,10.4vw,3.7rem); margin: 16px auto}
+  .lead {font-size: 1rem; max-width: 36ch; margin: auto}
+  .status,.btns,.hero-quicklinks {justify-content: center}
+  .btns {margin: 22px 0 6px}
+  .hero-quicklinks {gap: 16px}
+  .art {width: min(100%,410px)}
+  .art img {border-radius: 50% 50% 14px 14px}
+  .quick-categories a {margin-block: 13px; font-size: clamp(.95rem,4vw,1.2rem); padding-block: 8px}
+  .featured-pair,.where,.order .wrap {grid-template-columns: 1fr; gap: 20px}
+  .pair-photo {aspect-ratio: 3/2}
+  .pair-products .fav-card {padding-block: 15px}
+  .pair-products .fav-body {padding: 0}
+  .remaining-favorites {gap: 14px; margin-top: 18px}
+  .remaining-favorites h3 {font-size: 1.35rem}
+  .remaining-favorites .fav-desc {font-size: .87rem}
+  .remaining-favorites .fav-foot {flex-wrap: wrap; gap: 4px}
+  .sec-h {align-items: flex-start; flex-direction: column; gap: 9px}
+  .about .wrap {flex-direction: column; gap: 25px; text-align: center}
+  .about svg {width: 68px}
+  .where {gap: 38px}
+  footer .wrap {gap: 6px}
+}
+@media (max-width: 370px) {
+  .home {font-size: 1.15rem}
+  .nav ul {gap: 10px}
+  .cta {padding-inline: 12px}
+  .btns .ig-profile {font-size: .8rem}
+  .hero .btn {padding-inline: 15px}
+}
+@media (prefers-reduced-motion: reduce) {
+  html {scroll-behavior: auto}
+  *,*::before,*::after {transition: none !important}
+}
