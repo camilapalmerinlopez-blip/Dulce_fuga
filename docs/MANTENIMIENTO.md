@@ -35,7 +35,7 @@ Ejecuta las comprobaciones del [README](../README.md). Con el catálogo de dicie
 
 El proyecto de Vercel se llama `dulcefuga`. La configuración del repositorio utiliza la raíz del proyecto, con salida en `public/` y sin compilación. El servidor local de Python sirve archivos y las cabeceras de producción se comprueban en Vercel.
 
-El remoto local apunta a `camilapalmerinlopez-blip/Dulce_fuga`. Antes de integrar cambios confirma el acceso, el historial remoto y la rama de producción. Si la copia local carece de historial, trabaja en una copia limpia del repositorio conectado y transfiere solo los archivos revisados. Evita sobrescribir el historial remoto.
+El remoto local apunta a `camilapalmerinlopez-blip/Dulce_fuga`. Vercel publica automáticamente los cambios que llegan a `main`. Comprueba en el proyecto `dulcefuga` que el despliegue de producción corresponda al commit y tenga el estado `Ready`. Antes de integrar cambios confirma el acceso, el historial remoto y la rama de producción. Si la copia local carece de historial, trabaja en una copia limpia del repositorio conectado y transfiere solo los archivos revisados. Evita sobrescribir el historial remoto.
 
 ```powershell
 git status --short --untracked-files=all
